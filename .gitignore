@@ -1,0 +1,20 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies and generated output
+**/node_modules/
+**/vendor/
+**/dist/
+**/build/
+laravel/bootstrap/cache/*.php
+laravel/storage/*.key
+
+# Local databases and logs
+*.sqlite
+*.sqlite3
+*.log
